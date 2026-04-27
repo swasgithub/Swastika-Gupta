@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Swastika Gupta — Full-Stack Developer specializing in React, Spring Boot, Node.js & Java. B.Tech CSE student at Techno International Batanagar." />
+  <meta name="keywords" content="Swastika Gupta, Full Stack Developer, React, Spring Boot, Java, Portfolio, Kolkata" />
+  <meta name="author" content="Swastika Gupta" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Swastika Gupta — Full-Stack Developer" />
+  <meta property="og:description" content="Full-Stack Developer crafting scalable web applications with React, Spring Boot & Node.js." />
+  <meta property="og:type" content="website" />
+
+  <title>Swastika Gupta — Full-Stack Developer</title>
+
+  <!-- Favicon (inline SVG-based) -->
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Phosphor Icons (lightweight icon set) -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+</head>
+<body>
+
+  <!-- Ambient background mesh -->
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="assets/logo.svg" alt="SG Logo" />
+        <span>Swastika Gupta</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+
+      <!-- Left: text content -->
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          Open to work · Kolkata, India
+        </div>
+
+        <h1 class="hero-name">
+          Hello, I'm<br />
+          <span class="gradient-text">Swastika Gupta</span>
+        </h1>
+
+        <p class="hero-title">
+          <span id="typed-text"></span><span class="typed-cursor"></span>
+        </p>
+
+        <p class="hero-desc">
+          B.Tech CSE student @ Techno International Batanagar with a 8.51 CGPA.
+          I build end-to-end web applications — from pixel-perfect UIs to
+          production-grade APIs — using Java, React, Spring Boot & Node.js.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary"><span>Hire Me →</span></a>
+          <a href="assets/Swastika_Resume.pdf" download class="btn-secondary">
+            <i class="ph ph-download-simple"></i> Resume
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/swasgithub" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="ph ph-github-logo"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/swastikagupta23" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="ph ph-linkedin-logo"></i>
+          </a>
+          <a href="mailto:swastikagupta.2305@gmail.com" aria-label="Email">
+            <i class="ph ph-envelope-simple"></i>
+          </a>
+          <a href="tel:+919062677839" aria-label="Phone">
+            <i class="ph ph-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: photo + badges -->
+      <div class="hero-visual">
+        <div class="hero-img-wrapper">
+          <div class="hero-img-frame">
+            <div class="hero-img-inner">
+              <img src="assets/images/sw3.jpeg" alt="Swastika Gupta" loading="eager" />
+            </div>
+          </div>
+          <div class="hero-img-glow" aria-hidden="true"></div>
+
+          <!-- Floating badge — CGPA -->
+          <div class="hero-badge hero-badge-1">
+            <span class="badge-icon">🎓</span>
+            <div>
+              <div class="badge-label">CGPA</div>
+              <div class="badge-val">8.51 / 10</div>
+            </div>
+          </div>
+
+          <!-- Floating badge — Projects -->
+          <div class="hero-badge hero-badge-2">
+            <span class="badge-icon">⚡</span>
+            <div>
+              <div class="badge-label">Projects</div>
+              <div class="badge-val">Full-Stack</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="mouse"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+
+        <!-- Image collage -->
+        <div class="about-imgs reveal">
+          <div class="about-img-main">
+            <img src="assets/images/sw1.jpeg" alt="Swastika at college campus" loading="lazy" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="assets/images/sw2.jpeg" alt="Swastika at City of Stories" loading="lazy" />
+          </div>
+          <div class="about-img-accent" aria-hidden="true"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <p class="section-label reveal">ABOUT ME</p>
+          <h2 class="section-title reveal reveal-delay-1">
+            Crafting code that <span class="accent">matters</span>
+          </h2>
+
+          <p class="reveal reveal-delay-2">
+            I'm Swastika — a passionate Full-Stack Developer and B.Tech CSE student
+            at Techno International Batanagar, Kolkata. I scored 93.6% in my Higher
+            Secondary from St. Thomas' Girls School and currently hold a CGPA of 8.51.
+          </p>
+          <p class="reveal reveal-delay-3">
+            I love building products that blend elegant UI design with clean, scalable
+            backend architecture. From Spring Boot microservices to React SPAs, I enjoy
+            every layer of the stack. When I'm not coding, I'm probably at a hackathon
+            or debating — I was a college winner in an inter-college debate competition.
+          </p>
+
+          <!-- Detail rows -->
+          <div class="about-details reveal reveal-delay-3">
+            <div class="detail-row"><span class="detail-key">// name</span><span class="detail-val">Swastika Gupta</span></div>
+            <div class="detail-row"><span class="detail-key">// location</span><span class="detail-val">Kolkata, West Bengal, India</span></div>
+            <div class="detail-row"><span class="detail-key">// email</span><span class="detail-val">swastikagupta.2305@gmail.com</span></div>
+            <div class="detail-row"><span class="detail-key">// status</span><span class="detail-val" style="color:var(--cyan)">Open to Opportunities ✓</span></div>
+          </div>
+
+          <!-- Stats -->
+          <div class="about-stats reveal reveal-delay-4">
+            <div class="stat-card">
+              <div class="stat-num">8.51</div>
+              <div class="stat-label">Current CGPA (5th Sem)</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">93.6%</div>
+              <div class="stat-label">Higher Secondary Score</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2+</div>
+              <div class="stat-label">Full-Stack Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">3+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════ -->
+  <section class="skills" id="skills">
+    <div class="section-container">
+
+      <div class="skills-header">
+        <p class="section-label">TECHNICAL SKILLS</p>
+        <h2 class="section-title">What I work <span class="accent">with</span></h2>
+      </div>
+
+      <!-- Category cards -->
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="cat-icon">☕</div>
+          <div class="cat-title">Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="cat-icon">🎨</div>
+          <div class="cat-title">Frontend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Bootstrap 5</span>
+            <span class="skill-tag">EJS</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="cat-icon">⚙️</div>
+          <div class="cat-title">Backend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">JWT</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-3">
+          <div class="cat-icon">🗄️</div>
+          <div class="cat-title">Databases</div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">NoSQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="cat-icon">🧠</div>
+          <div class="cat-title">Concepts</div>
+          <div class="skill-tags">
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">MVC</span>
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">Layered Architecture</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="cat-icon">🛠️</div>
+          <div class="cat-title">Tools & Platforms</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Vite</span>
+            <span class="skill-tag">Axios</span>
+            <span class="skill-tag">Gemini API</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Proficiency bars -->
+      <div class="skills-bars reveal">
+        <p class="skills-bars-title">Proficiency Overview</p>
+        <div class="bars-grid">
+
+          <div class="bar-item">
+            <div class="bar-label"><span>Java</span><span>88%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="88%"></div></div>
+          </div>
+
+          <div class="bar-item">
+            <div class="bar-label"><span>React.js</span><span>84%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="84%"></div></div>
+          </div>
+
+          <div class="bar-item">
+            <div class="bar-label"><span>Spring Boot</span><span>82%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="82%"></div></div>
+          </div>
+
+          <div class="bar-item">
+            <div class="bar-label"><span>Node.js / Express</span><span>80%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="80%"></div></div>
+          </div>
+
+          <div class="bar-item">
+            <div class="bar-label"><span>JavaScript</span><span>85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="85%"></div></div>
+          </div>
+
+          <div class="bar-item">
+            <div class="bar-label"><span>MySQL / MongoDB</span><span>78%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="78%"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════ -->
+  <section class="projects" id="projects">
+    <div class="section-container">
+
+      <div class="projects-header">
+        <div>
+          <p class="section-label reveal">PROJECTS</p>
+          <h2 class="section-title reveal reveal-delay-1">
+            What I've <span class="accent">built</span>
+          </h2>
+        </div>
+        <a href="https://github.com/swasgithub" target="_blank" rel="noopener" class="projects-link reveal reveal-delay-2">
+          View all on GitHub <i class="ph ph-arrow-up-right"></i>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">🏢</div>
+            <div class="project-links">
+              <a href="https://github.com/swasgithub" target="_blank" rel="noopener" title="GitHub Repository" aria-label="GitHub">
+                <i class="ph ph-github-logo"></i>
+              </a>
+              <a href="#" title="Live Demo" aria-label="Live demo (coming soon)">
+                <i class="ph ph-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">Employee Management System</h3>
+          <p class="project-desc">
+            A comprehensive full-stack management platform built with Spring Boot 3 &amp;
+            React 19 (Vite). Features layered architecture (Controller–Service–Repository),
+            DTOs, centralized exception handling, and a responsive Bootstrap 5 UI backed
+            by a normalized MySQL database with real-time CRUD operations.
+          </p>
+          <div class="project-techs">
+            <span class="project-tech">Java</span>
+            <span class="project-tech">Spring Boot</span>
+            <span class="project-tech">React</span>
+            <span class="project-tech">MySQL</span>
+            <span class="project-tech">REST API</span>
+            <span class="project-tech">Vite</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-top">
+            <div class="project-icon">🔗</div>
+            <div class="project-links">
+              <a href="https://github.com/swasgithub" target="_blank" rel="noopener" title="GitHub Repository" aria-label="GitHub">
+                <i class="ph ph-github-logo"></i>
+              </a>
+              <a href="#" title="Live Demo" aria-label="Live demo (coming soon)">
+                <i class="ph ph-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-name">SmartLink AI</h3>
+          <p class="project-desc">
+            An AI-powered URL shortener with webpage summarization and safety detection
+            via the Gemini API. Implements JWT authentication, a real-time analytics
+            engine for click tracking, database-level caching for AI results, and a
+            personalized CRUD dashboard — all backed by Node.js, Express, and MongoDB.
+          </p>
+          <div class="project-techs">
+            <span class="project-tech">Node.js</span>
+            <span class="project-tech">Express.js</span>
+            <span class="project-tech">MongoDB</span>
+            <span class="project-tech">Gemini API</span>
+            <span class="project-tech">JWT</span>
+            <span class="project-tech">EJS</span>
+          </div>
+        </div>
+
+        <!-- Placeholder / "Coming soon" card -->
+        <div class="project-card reveal reveal-delay-2" style="border-style:dashed; border-color:rgba(255,255,255,0.1); justify-content:center; align-items:center; text-align:center; min-height:260px;">
+          <div style="color:var(--text-faint); font-size:2rem; margin-bottom:1rem;">✦</div>
+          <h3 class="project-name" style="color:var(--text-faint); font-size:1rem;">More projects brewing…</h3>
+          <p class="project-desc" style="text-align:center; font-size:0.82rem;">
+            Currently building something new. Check GitHub for the latest updates.
+          </p>
+          <a href="https://github.com/swasgithub" target="_blank" rel="noopener" class="btn-secondary" style="margin-top:1rem; font-size:0.8rem; padding:0.5rem 1.2rem;">
+            <i class="ph ph-github-logo"></i> Follow on GitHub
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════
+       EDUCATION & ACHIEVEMENTS
+  ══════════════════════════════════════ -->
+  <section class="education" id="education">
+    <div class="section-container">
+
+      <div class="education-header">
+        <p class="section-label">EDUCATION & ACHIEVEMENTS</p>
+        <h2 class="section-title">The <span class="accent">journey</span> so far</h2>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">🎓</div>
+          <div class="timeline-content">
+            <div class="timeline-period">Aug 2023 – Present</div>
+            <div class="timeline-title">B.Tech — Computer Science & Engineering</div>
+            <div class="timeline-sub">Techno International Batanagar, Kolkata, West Bengal</div>
+            <span class="timeline-detail">CGPA: 8.51 (5th Semester)</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-dot">📚</div>
+          <div class="timeline-content">
+            <div class="timeline-period">Apr 2021 – Apr 2023</div>
+            <div class="timeline-title">Higher Secondary Education (ICSE / ISC)</div>
+            <div class="timeline-sub">St. Thomas' Girls School, Kolkata, West Bengal</div>
+            <span class="timeline-detail">Percentage: 93.6%</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certs + Achievements -->
+      <div class="extras-grid">
+
+        <div class="extras-card reveal">
+          <div class="extras-card-title">
+            <span class="e-icon">🏅</span> Certifications
+          </div>
+          <ul class="extras-list">
+            <li>Frontend Developer (React) — HackerRank · 2025</li>
+            <li>Java (Basic) — HackerRank · 2025</li>
+            <li>DSA using Java — Swayam NPTEL · Jul–Oct 2024</li>
+          </ul>
+        </div>
+
+        <div class="extras-card reveal reveal-delay-1">
+          <div class="extras-card-title">
+            <span class="e-icon">🏆</span> Achievements
+          </div>
+          <ul class="extras-list">
+            <li>Academic Excellence Award — 2024 Semester Examinations</li>
+            <li>College Winner (Prelims) — Inter-college Debate Competition</li>
+            <li>Smart India Hackathon (SIH) Participant</li>
+            <li>GHCI 2025 Hackathon Participant</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="contact-grid">
+
+        <!-- Left: info -->
+        <div class="contact-info">
+          <p class="section-label reveal">GET IN TOUCH</p>
+          <h2 class="section-title reveal reveal-delay-1">Let's build something <span class="accent">great</span></h2>
+          <p class="reveal reveal-delay-2">
+            I'm actively looking for internship and full-time opportunities. Whether
+            you have a project in mind, want to collaborate, or just want to say hi —
+            my inbox is always open.
+          </p>
+          <div class="contact-channels">
+
+            <a href="mailto:swastikagupta.2305@gmail.com" class="channel-item reveal reveal-delay-2">
+              <div class="channel-icon"><i class="ph ph-envelope-simple"></i></div>
+              <div class="channel-info">
+                <div class="channel-label">EMAIL</div>
+                <div class="channel-val">swastikagupta.2305@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/swastikagupta23" target="_blank" rel="noopener" class="channel-item reveal reveal-delay-3">
+              <div class="channel-icon"><i class="ph ph-linkedin-logo"></i></div>
+              <div class="channel-info">
+                <div class="channel-label">LINKEDIN</div>
+                <div class="channel-val">linkedin.com/in/swastikagupta23</div>
+              </div>
+            </a>
+
+            <a href="https://github.com/swasgithub" target="_blank" rel="noopener" class="channel-item reveal reveal-delay-4">
+              <div class="channel-icon"><i class="ph ph-github-logo"></i></div>
+              <div class="channel-info">
+                <div class="channel-label">GITHUB</div>
+                <div class="channel-val">github.com/swasgithub</div>
+              </div>
+            </a>
+
+            <a href="tel:+919062677839" class="channel-item reveal reveal-delay-4">
+              <div class="channel-icon"><i class="ph ph-phone"></i></div>
+              <div class="channel-info">
+                <div class="channel-label">PHONE</div>
+                <div class="channel-val">+91 9062677839</div>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="contact-form-card reveal reveal-delay-2">
+          <div class="form-title">Send a message</div>
+          <div class="form-subtitle">I usually respond within 24 hours.</div>
+
+          <!-- Web3Forms form -->
+          <form id="contactForm" novalidate>
+            <!-- 
+              ⚠️ IMPORTANT: Replace YOUR_ACCESS_KEY_HERE with your actual
+              Web3Forms access key from https://app.web3forms.com/
+            -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+            <input type="hidden" name="subject" value="New Portfolio Contact from " />
+            <input type="hidden" name="from_name" value="Portfolio Contact Form" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <div class="form-group">
+              <label for="name">YOUR NAME</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Aarav Sharma" autocomplete="name" />
+              <span class="form-error" id="nameErr"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">YOUR EMAIL</label>
+              <input type="email" id="email" name="email" placeholder="e.g. aarav@company.com" autocomplete="email" />
+              <span class="form-error" id="emailErr"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">YOUR MESSAGE</label>
+              <textarea id="message" name="message" placeholder="Tell me about the project or opportunity…"></textarea>
+              <span class="form-error" id="messageErr"></span>
+            </div>
+
+            <button type="submit" class="form-submit">
+              Send Message <span>→</span>
+            </button>
+          </form>
+
+          <!-- Success state -->
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">🚀</div>
+            <strong>Message sent!</strong>
+            <p>Thanks for reaching out. I'll get back to you shortly.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <p>Designed & built with <span>♥</span> by <span>Swastika Gupta</span> · 2025</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="https://github.com/swasgithub" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/swastikagupta23" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Swastika_Resume.pdf" download>Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" aria-label="Back to top">
+    <i class="ph ph-arrow-up"></i>
+  </button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
